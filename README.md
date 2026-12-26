@@ -1,5 +1,7 @@
 # Retail Sales Analysis — Chinook sample digital music store
 
+[![CI](https://github.com/mayur743/zala/actions/workflows/ci.yml/badge.svg)](https://github.com/mayur743/zala/actions/workflows/ci.yml)
+
 A reproducible entry-level data analyst case study using **SQLite, SQL, Python, pandas and matplotlib**. It analyzes the Chinook sample digital music store database as an educational retail-style dataset. The records are sample/fictitious—not real commercial retail customers or sales.
 
 ## Questions answered
@@ -54,8 +56,8 @@ The run fails loudly for missing tables, duplicate primary keys, orphan foreign 
 
 The source contains no cost, margin, discount, returns, tax, marketing, inventory, currency-conversion or population-denominator fields. Consequently, this project makes no profit, causal, churn, lifetime-value or forecast claims. Billing country is descriptive, not a market-size measure. See [`outputs/findings.md`](outputs/findings.md) for the full caveat set.
 
-## Data source and learning disclosure
+## Data source & attribution
 
-Source: [lerocha/chinook-database](https://github.com/lerocha/chinook-database), specifically [`Chinook_Sqlite.sql`](https://github.com/lerocha/chinook-database/blob/master/ChinookDatabase/DataSources/Chinook_Sqlite.sql), fetched 2026-09-14. The original license and provenance are in [`data/provenance.md`](data/provenance.md). The source README is preserved at [`data/SOURCE-README.md`](data/SOURCE-README.md).
+Source: [lerocha/chinook-database](https://github.com/lerocha/chinook-database), specifically [`Chinook_Sqlite.sql`](https://github.com/lerocha/chinook-database/blob/master/ChinookDatabase/DataSources/Chinook_Sqlite.sql), fetched 2026-09-14. The original license and provenance are documented in [`data/provenance.md`](data/provenance.md), and the upstream source README is preserved at [`data/SOURCE-README.md`](data/SOURCE-README.md).
 
-This project demonstrates a learning workflow—not employment, certification or prior professional experience. **Learning project prepared with AI assistance; review, reproduce, and adapt before presenting.**
+> **Note:** Chinook is a sample/fictitious digital music store database used for educational and portfolio analysis—not real commercial customer or sales records.
