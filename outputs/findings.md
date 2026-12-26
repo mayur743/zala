@@ -55,6 +55,6 @@ Source: [lerocha/chinook-database](https://github.com/lerocha/chinook-database),
 
 Important limitations: no cost, margin, discount, returns, tax, marketing, inventory, currency conversion or population denominators are present. `Invoice.Total` is treated as the recorded order total. Country is billing country, not necessarily customer residence or market location. Repeat-customer results are conditional on customers appearing in this sample and its observed dates; they are not cohort retention. No causal, profit, churn, or extrapolated claims are made.
 
-## Skills demonstrated and learning context
+## Skills demonstrated
 
-This learning project demonstrates a reproducible workflow with SQLite, SQL joins/CTEs/window functions, pandas, matplotlib, data-quality validation, reconciliation, aggregation, CSV reporting and cautious interpretation. It is not a claim of employment, certification or prior professional experience. **Learning project prepared with AI assistance; review, reproduce, and adapt before presenting.**
+This project demonstrates a reproducible analytics workflow with SQLite, SQL joins/CTEs/window functions, pandas, matplotlib, automated data-quality validation, invoice-to-line reconciliation, aggregation, CSV reporting, and cautious interpretation of sample data.
